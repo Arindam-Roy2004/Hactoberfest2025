@@ -8,6 +8,7 @@ A beginner-friendly weather application built using **HTML**, **CSS**, and **Jav
 ## 🚀 Features
 
 - 🔍 Search weather by city name  
+- ⌨️ Enter key support for quick search
 - 🌡️ Display temperature in Celsius  
 - 💧 Show humidity and wind speed  
 - 🌤️ Dynamic weather icons based on conditions (Clear, Clouds, Rain, Drizzle, Mist, Snow)
