@@ -8,10 +8,13 @@ A beginner-friendly weather application built using **HTML**, **CSS**, and **Jav
 ## 🚀 Features
 
 - 🔍 Search weather by city name  
+- ⌨️ Enter key support for quick search
+- ⏳ Loading state with animated spinner
+- 🚨 Comprehensive error handling (network errors, invalid cities, empty input)
 - 🌡️ Display temperature in Celsius  
 - 💧 Show humidity and wind speed  
-- 🌤️ Dynamic weather icons based on conditions  
-- ⚠️ Error message for invalid city names  
+- 🌤️ Dynamic weather icons based on conditions (Clear, Clouds, Rain, Drizzle, Mist, Snow)
+- ⚠️ User-friendly error messages  
 
 ---
 
