@@ -10,7 +10,7 @@ A beginner-friendly weather application built using **HTML**, **CSS**, and **Jav
 - 🔍 Search weather by city name  
 - 🌡️ Display temperature in Celsius  
 - 💧 Show humidity and wind speed  
-- 🌤️ Dynamic weather icons based on conditions  
+- 🌤️ Dynamic weather icons based on conditions (Clear, Clouds, Rain, Drizzle, Mist, Snow)
 - ⚠️ Error message for invalid city names  
 
 ---
